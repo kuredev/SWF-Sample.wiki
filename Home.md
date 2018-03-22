@@ -6,7 +6,7 @@
 
 ![流れ](https://s3-ap-northeast-1.amazonaws.com/swf.kuredev.info/%E3%83%A1%E3%82%BD%E3%83%83%E3%83%89.png)
 
-![詳細](https://s3-ap-northeast-1.amazonaws.com/swf.kuredev.info/ff.png)
+![詳細](https://s3-ap-northeast-1.amazonaws.com/swf.kuredev.info/%E8%A9%B3%E7%B4%B0.png)
 
 ### デサイダの実装例
 * ポーリングの結果、1つでも「ActivityTaskCompleted」があれば（アクティビティが実行されていたら）完了する、無ければアクティビティをスケジュールする
@@ -79,7 +79,7 @@ function isAtivityCompleted(array $events){
 # Flow FrameWork概要
 ## SDKメソッドとFlow FrameWorkで提供されているクラス等の関係
 スタータ/ワーカは以下のクラスメソッドで実行される
-![概要](https://s3-ap-northeast-1.amazonaws.com/swf.kuredev.info/ff.png)
+![概要](https://s3-ap-northeast-1.amazonaws.com/swf.kuredev.info/FlowFramework%E3%81%A8%E3%81%AE%E9%96%A2%E4%BF%82.png)
 
 ## デサイダの実装方法
 「AWS::Flow::Workflows」を継承したクラスでワークフローのロジックを簡易に実装可能
